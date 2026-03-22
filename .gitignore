@@ -1,4 +1,18 @@
-_pycache_/
-*.pyc
-.vscode/
+# Python bytecode (compiled files)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments (to keep the repo light)
+.venv/
+venv/
+env/
 .env
+
+# VS Code specific files
+.vscode/
+
+# Operating system files
+Thumbs.db
+desktop.ini
+.DS_Store
